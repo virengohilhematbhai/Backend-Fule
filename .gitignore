@@ -10,17 +10,19 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-# Environment variables
+*.local
 .env
 .env.production
-.env.local
 
-# Executables & Binaries
-cloudflared.exe
-*.exe
-
-# Uploaded Files
-uploads/*
-!uploads/.gitkeep
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
 .vercel
